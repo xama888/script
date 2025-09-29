@@ -1,0 +1,184 @@
+if game.PlaceId == 15751118261 then
+
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+    local Window = Rayfield:CreateWindow({
+   Name = "Teleport Gui",
+   Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+   LoadingTitle = "Carregando...",
+   LoadingSubtitle = "sei la",
+   ShowText = "Rayfield", -- for mobile users to unhide rayfield, change if you'd like
+   Theme = "Default", -- Check https://docs.sirius.menu/rayfield/configuration/themes
+
+   ToggleUIKeybind = "K", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false, -- Prevents Rayfield from warning when the script has a version mismatch with the interface
+
+   ConfigurationSaving = {
+      Enabled = false,
+      FolderName = nil, -- Create a custom folder for your hub/game
+      FileName = "Big Hub"
+   },
+
+   Discord = {
+      Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
+      Invite = "noinvitelink", -- The Discord invite code, do not include discord.gg/. E.g. discord.gg/ ABCD would be ABCD
+      RememberJoins = true -- Set this to false to make them join the discord every time they load it up
+   },
+
+   KeySystem = false, -- Set this to true to use our key system
+   KeySettings = {
+      Title = "Untitled",
+      Subtitle = "Key System",
+      Note = "No method of obtaining the key is provided", -- Use this to tell the user how to get a key
+      FileName = "Key", -- It is recommended to use something unique as other scripts using Rayfield may overwrite your key file
+      SaveKey = true, -- The user's key will be saved, but if you change the key, they will be unable to use your script
+      GrabKeyFromSite = false, -- If this is true, set Key below to the RAW site you would like Rayfield to get the key from
+      Key = {"Hello"} -- List of keys that will be accepted by the system, can be RAW file links (pastebin, github etc) or simple strings ("hello","key22")
+   }
+})
+
+local Tab = Window:CreateTab("😈 Teleport", nil) -- Title, Image
+local Section = Tab:CreateSection("Main")
+ Rayfield:Notify({
+   Title = "Executado com sucesso!",
+   Content = "TELEPORT",
+   Duration = 3.5,
+   Image = nil,
+})
+
+local Button = Tab:CreateButton({
+   Name = "Infinite Yeld",
+   Callback = function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/DarkNetworks/Infinite-Yield/main/latest.lua'))()
+   end,
+})
+
+    local Button = Tab:CreateButton({
+   Name = "Começar",
+   Callback = function()
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.00348461233, 52.4998741, -731.419189, -0.999760807, 6.40646158e-09, 0.0218715314, 5.60084157e-09, 1, -3.68954538e-08, -0.0218715314, -3.67641277e-08, -0.999760807)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.532666624, 52.4999962, -693.083679, -0.999981642, -4.36252723e-09, 0.00605536019, -4.06862988e-09, 1, 4.85473848e-08, -0.00605536019, 4.8521855e-08, -0.999981642)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.000440618867, 52.4998741, -657.245483, -0.999995172, 2.31716833e-11, 0.00310760434, -2.31673049e-11, 1, -1.49114463e-08, -0.00310760434, -1.49114463e-08, -0.999995172)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.123078778, 58.4998741, -607.130188, -0.999371886, -5.16316341e-08, 0.0354374759, -5.19822194e-08, 1, -8.97169095e-09, -0.0354374759, -1.08081748e-08, -0.999371886)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.363730788, 58.4998741, -563.460571, -0.999406159, 2.2506752e-08, -0.0344568528, 2.07792628e-08, 1, 5.04929183e-08, 0.0344568528, 4.97469443e-08, -0.999406159)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.123151496, 73.4998703, -524.637268, -0.99998349, 4.37358638e-09, 0.00574569777, 4.19667678e-09, 1, -3.08020276e-08, -0.00574569777, -3.07774073e-08, -0.99998349)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.286397934, 73.4998703, -474.770844, -0.999966264, -5.48697177e-09, -0.00821274053, -5.81053294e-09, 1, 3.93736457e-08, 0.00821274053, 3.9420037e-08, -0.999966264)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.312615365, 73.4998703, -424.576141, -0.999999881, 2.35849673e-09, -0.000522402639, 2.36739384e-09, 1, -1.70305174e-08, 0.000522402639, -1.7031752e-08, -0.999999881)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.508607864, 101.24987, -399.377625, -0.99946934, -1.45125982e-08, 0.0325727649, -1.1092502e-08, 1, 1.05179353e-07, -0.0325727649, 1.04762229e-07, -0.99946934)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.137950435, 119.24987, -370.572266, -0.999463558, 2.53187316e-09, 0.0327499285, 1.92350469e-09, 1, -1.86076807e-08, -0.0327499285, -1.85347044e-08, -0.999463558)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.301056027, 119.24987, -335.059357, -0.999484122, -2.56250043e-09, -0.0321172774, -3.01747671e-09, 1, 1.41176217e-08, 0.0321172774, 1.42072514e-08, -0.999484122)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.15896374, 119.24987, -298.972565, -0.999989629, -1.2101971e-08, 0.00455199135, -1.18040777e-08, 1, 6.54692727e-08, -0.00455199135, 6.54148664e-08, -0.999989629)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.235877991, 119.24987, -257.068909, -0.999998331, 1.6351277e-09, -0.0018355865, 1.65130665e-09, 1, -8.81258355e-09, 0.0018355865, -8.81559981e-09, -0.999998331)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.05686569, 119.24987, -210.570175, -0.999844193, -9.286511e-10, -0.0176534653, -1.22031363e-09, 1, 1.65107714e-08, 0.0176534653, 1.65297411e-08, -0.999844193)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.0105388928, 119.24987, -173.261475, -0.999998808, -6.46477716e-08, 0.00153429946, -6.477282e-08, 1, -8.14555889e-08, -0.00153429946, -8.15548731e-08, -0.999998808)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.190513596, 119.24987, -120.865372, -0.999992609, 7.36030614e-08, 0.00383704877, 7.35247951e-08, 1, -2.05385149e-08, -0.00383704877, -2.02562447e-08, -0.999992609)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.208688721, 139.249863, -83.896347, -0.999949813, -5.54807151e-08, 0.0100163352, -5.53244313e-08, 1, 1.58800812e-08, -0.0100163352, 1.53251367e-08, -0.999949813)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.272520036, 153.249863, -52.7870979, -0.999880373, -8.51808011e-08, -0.0154665867, -8.55345661e-08, 1, 2.22114078e-08, 0.0154665867, 2.35316797e-08, -0.999880373)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.2754879, 153.249863, -7.14458847, -0.999927938, -6.70971403e-08, 0.0120055731, -6.68697666e-08, 1, 1.93405398e-08, -0.0120055731, 1.85363369e-08, -0.999927938)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.0301323142, 168.749863, 27.7022247, -0.999975204, -6.15960687e-08, -0.007040889, -6.17143812e-08, 1, 1.65861422e-08, 0.007040889, 1.70202554e-08, -0.999975204)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.675515354, 168.749863, 67.3398209, -0.999993563, -3.19320321e-08, 0.00358681637, -3.19033013e-08, 1, 8.06767986e-09, -0.00358681637, 7.95319721e-09, -0.999993563)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.477977753, 168.749863, 106.327637, -0.999984741, 3.96066753e-08, 0.00552800763, 3.95892634e-08, 1, -3.25951577e-09, -0.00552800763, -3.0406162e-09, -0.999984741)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.670295715, 168.749863, 154.610168, -0.999992073, -8.06346421e-08, -0.00398323545, -8.06586726e-08, 1, 5.87237636e-09, 0.00398323545, 6.19361229e-09, -0.999992073)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.395662278, 168.749863, 204.773254, -0.999941409, -3.78418576e-08, 0.0108238393, -3.78082312e-08, 1, 3.31153416e-09, -0.0108238393, 2.90210989e-09, -0.999941409)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.459933937, 168.749863, 245.71846, -0.999949872, -6.37016342e-08, 0.0100126397, -6.36504538e-08, 1, 5.43059153e-09, -0.0100126397, 4.79301043e-09, -0.999949872)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.147657424, 168.749863, 293.208923, -0.999918163, 8.31043323e-08, -0.0127930045, 8.31775253e-08, 1, -5.18953769e-09, 0.0127930045, -6.25320373e-09, -0.999918163)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.14765738, 168.749863, 293.208923, -0.999918163, -5.14760288e-08, -0.0127930045, -5.15213614e-08, 1, 3.21395732e-09, 0.0127930045, 3.87280741e-09, -0.999918163)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.630970001, 168.749863, 329.897675, -0.999913216, -1.2044219e-09, -0.0131722642, -1.20551091e-09, 1, 7.47299583e-11, 0.0131722642, 9.06027822e-11, -0.999913216)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.73479855, 168.749985, 366.30542, -0.999540687, 5.06444344e-08, -0.0303046666, 5.07366238e-08, 1, -2.27320807e-09, 0.0303046666, -3.80972054e-09, -0.999540687)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.083053425, 168.749985, 413.24823, -0.999251068, 2.66293707e-08, 0.038695734, 2.65319233e-08, 1, -3.03185632e-09, -0.038695734, -2.00291339e-09, -0.999251068)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.0309981965, 179.749985, 441.651947, -0.999991953, -7.56038503e-08, -0.00401544897, -7.56260761e-08, 1, 5.38324141e-09, 0.00401544897, 5.68687053e-09, -0.999991953)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(.36671638, 183.749985, 483.174805, -0.999482989, 2.29552608e-08, -0.032151714, 2.29989112e-08, 1, -9.8782893e-10, 0.032151714, -1.72677261e-09, -0.999482989)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.0766066536, 200.749985, 513.804871, -0.999114156, -1.09336469e-08, 0.042081669, -1.08893499e-08, 1, 1.28186928e-09, -0.042081669, 8.22491741e-10, -0.999114156)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.811756194, 200.749985, 561.109375, -0.999879241, 8.11673289e-08, -0.015539051, 8.12524661e-08, 1, -4.84741225e-09, 0.015539051, -6.10941342e-09, -0.999879241)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.117828399, 228.499863, 588.934875, -0.999689162, 8.43062793e-08, 0.0249307174, 8.4121865e-08, 1, -8.44585557e-09, -0.0249307174, -6.34601216e-09, -0.999689162)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.394161165, 218.499985, 639.454102, -0.999985039, -1.29814367e-07, -0.00546984794, -1.29865896e-07, 1, 9.0639185e-09, 0.00546984794, 9.77412995e-09, -0.999985039)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.336046338, 218.499985, 691.514954, -0.892625928, 4.7207982e-10, 0.450798094, -1.44010615e-09, 1, -3.89876531e-09, -0.450798094, -4.12933598e-09, -0.892625928)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.297399521, 218.499985, 740.033081, -0.999999702, -1.10940412e-09, 0.000796460488, -1.09439191e-09, 1, 1.88490219e-08, -0.000796460488, 1.88481444e-08, -0.999999702)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.563735962, 218.499985, 780.857666, -0.999978721, 6.34456709e-09, -0.00652387179, 7.04771885e-09, 1, -1.07758346e-07, 0.00652387179, -1.0780203e-07, -0.999978721)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.258953094, 218.499985, 825.025452, -0.999976218, -6.09242434e-09, 0.0069003175, -5.37811617e-09, 1, 1.03536728e-07, -0.0069003175, 1.03497158e-07, -0.999976218)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.791704178, 236.499985, 855.179871, -0.999843955, -1.34324785e-09, -0.0176647604, -1.74613723e-09, 1, 2.27920935e-08, 0.0176647604, 2.28193819e-08, -0.999843955)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.657485962, 236.499985, 896.597351, -0.999994755, -3.66026542e-10, 0.00324051315, -3.45875079e-10, 1, 6.21916652e-09, -0.00324051315, 6.21801322e-09, -0.999994755)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.06400299, 236.499985, 935.583069, -0.999945641, 2.27072317e-09, -0.0104268529, 2.67283351e-09, 1, -3.85509615e-08, 0.0104268529, -3.85767365e-08, -0.999945641)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.286262512, 236.499985, 986.048767, -0.999881268, 5.78016657e-09, 0.0154093523, 4.26630775e-09, 1, -9.82757271e-08, -0.0154093523, -9.81983135e-08, -0.999881268)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.476669312, 233.499985, 1027.30005, -0.999828994, 2.4556841e-09, 0.0184914935, 1.68377789e-09, 1, -4.17594244e-08, -0.0184914935, -4.17211474e-08, -0.999828994)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.79094696, 249.499985, 1058.13135, -0.999155879, -1.52555868e-09, -0.0410799719, -2.58899302e-09, 1, 2.58337263e-08, 0.0410799719, 2.59182755e-08, -0.999155879)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.166126251, 249.499985, 1112.38293, -0.99993366, 1.11099874e-09, 0.0115162442, 8.93598029e-10, 1, -1.88828917e-08, -0.0115162442, -1.88713489e-08, -0.99993366)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.56175613, 249.499985, 1152.39233, -0.999392152, 1.30040712e-09, -0.0348614305, 2.0698685e-09, 1, -2.20359073e-08, 0.0348614305, -2.2094671e-08, -0.999392152)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.749830246, 249.499985, 1186.32324, -0.999713838, -1.77984807e-10, 0.0239218641, -1.05591855e-10, 1, 3.02748848e-09, -0.0239218641, 3.02409608e-09, -0.999713838)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.466739237, 249.499985, 1221.36084, -0.999986649, -4.42577663e-09, 0.00516272383, -4.00975386e-09, 1, 8.05923861e-08, -0.00516272383, 8.0570608e-08, -0.999986649)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.0955200195, 249.499985, 1280.83154, -0.999980509, -1.63780919e-10, 0.00624184264, -1.45274681e-10, 1, 2.96532177e-09, -0.00624184264, 2.9643572e-09, -0.999980509)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.71138382, 244.499985, 1330.57971, -0.999472916, -4.79277285e-09, -0.0324638337, -7.60693553e-09, 1, 8.65625722e-08, 0.0324638337, 8.67638974e-08, -0.999472916)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.597084045, 247.499985, 1367.05945, -0.999533832, -1.51965152e-09, 0.0305313915, -6.78766821e-10, 1, 2.75520087e-08, -0.0305313915, 2.75184409e-08, -0.999533832)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.70149231, 258.499969, 1416.52771, -0.999997795, -3.9939474e-09, -0.0021106936, -4.14661505e-09, 1, 7.23262445e-08, 0.0021106936, 7.2334835e-08, -0.999997795)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.657743394, 258.499969, 1458.26904, -0.999999464, -3.35937234e-09, 0.00104800635, -3.2955878e-09, 1, 6.08645152e-08, -0.00104800635, 6.08610264e-08, -0.999999464)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.60551262, 258.499969, 1493.64575, -0.999641299, -5.6808318e-09, -0.0267812442, -8.43517522e-09, 1, 1.02733026e-07, 0.0267812442, 1.0292208e-07, -0.999641299)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-0.287826538, 258.499969, 1552.3678, -0.999480605, -2.52492222e-10, 0.0322255604, -1.04920315e-10, 1, 4.58103422e-09, -0.0322255604, 4.57527394e-09, -0.999480605)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.185520157, 258.499969, 1607.21033, -0.999962747, -3.38928818e-09, -0.00863078143, -3.91929289e-09, 1, 6.1391745e-08, 0.00863078143, 6.1423286e-08, -0.999962747)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1.15076447, 258.499969, 1651.05872, -0.999757767, -4.4372217e-09, -0.0220079776, -6.20610985e-09, 1, 8.03065561e-08, 0.0220079776, 8.0423689e-08, -0.999757767)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.210834503, 258.499969, 1688.67688, -0.99968797, 1.37680767e-09, 0.0249781851, 7.52884144e-10, 1, -2.49881431e-08, -0.0249781851, -2.49615404e-08, -0.99968797)
+wait(0.5)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0.33188954, 258.499969, 1738.51062, -0.999811828, -2.76910361e-09, -0.0193991158, -3.21389337e-09, 1, 2.28971775e-08, 0.0193991158, 2.29552164e-08, -0.999811828)
+   end,
+})
+end
